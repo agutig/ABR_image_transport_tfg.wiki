@@ -6,6 +6,8 @@ Welcome to the repository, the end of this proyect was to realice an implementat
 
 This was my final bachelor's degree work so hope you find it usefull!
 
+Special thanks to my tutor [@jmguerreroh](https://github.com/jmguerreroh) for introducing me to ROS 2, guiding me in the success of this project.
+
 _______________________________________________________________________________________________________________________________________
 
 In this wiki you will find a completly overview of ABR systems for robotics until today (24/12/24), but you will probably find it updated on [ABR_Image_Transport](https://github.com/agutig/ABR_image_transport) since it is the official continuation.
