@@ -14,8 +14,8 @@ Each segment is carefully designed to vary throughput over time, emulating the d
 
 
 ### Index
-* Predictors benchmarks
-* Full system benchmarks
+* [Predictor's Benchmark](https://github.com/agutig/ABR_image_transport_tfg/wiki/Predictor-Tests)
+* Full system's benchmark
 * Comparison with Theora (Outperforms it by far)
 
 
