@@ -1,7 +1,7 @@
 # ABR Logic
 The ABR algorithm has been implemented based on throughput. This decision was made because incorporating a buffer for video segments would result in additional latency, and its small size could compromise the proper analysis of the transmission. However, these algorithms are closely dependent on two factors: the latency measurement method and the quality management logic.
 
-![Global logic used](https://github.com/agutig/media_repository/blob/main/pictures/abr_logic_esp.png)
+![Global logic used](https://github.com/agutig/media_repository/blob/main/pictures/abr_logic_eng.png)
 
 ### Latency Measurement
 The chosen method for latency measurement is **reactive latency**, which involves measuring latency exclusively with the time measurements obtained on the client side, independently of the timestamps sent by the server. This simplifies the implementation as it avoids the need to coordinate both involved machines. However, this approach has the limitation that latency measurement is based on the reception time of the previous packet, which causes the estimated bitrate to always be lower than the maximum possible due to the relationship between message size and the packet transmission cadence, corresponding in this case to the framerate.
