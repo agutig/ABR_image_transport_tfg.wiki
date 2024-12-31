@@ -9,7 +9,7 @@ It is important to note that exceeding the channel's capacity does not immediate
 
 In the following figure, it can be observed that, in general terms, the system operates appropriately, aiming to stay below the channel capacity threshold. Additionally, it adapts to the various artifacts presented in the different segments of the experiment, thus demonstrating its ability to adjust and optimize under varying network conditions.
 
-![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_3.png)
+<img src="https://github.com/agutig/media_repository/blob/main/pictures/benchmark_3.png" alt="Benchmark" width="600">
 - <span style="color:purple;">**Purple**</span>: Applied configuration  
 - <span style="color:black;">**Black**</span>: Channel capacity
 
@@ -33,7 +33,7 @@ In comparison to the other two scenarios, if the channel capacity significantly 
 
 As a conclusion for this analysis, it can be observed that, in general terms, the system responds robustly and adequately. However, it presents two associated problems: the difficulty of reaching an optimal maximum under regular conditions, due to temporal estimation being exclusively client-side, and the proximity of the maximum rate to the channel limit, which narrows the decision threshold. These issues can be effectively resolved by introducing a maximum desired quality threshold and softening the ripple filter order, further optimizing the system's performance.
 
-![Benchmark](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_4.png)
+<img src="https://github.com/agutig/media_repository/blob/main/pictures/benchmark_4.png" alt="Benchmark" width="600">
 - <span style="color:purple;">**Purple**</span>: Applied configuration  
 - <span style="color:black;">**Black**</span>: Channel capacity
 
