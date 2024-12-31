@@ -17,7 +17,10 @@ For the video, **'Big Buck Bunny'** was used, an animation created by the Blende
 
 ### Segment A
 ![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_5.png)
-Comparison of the proposed system (left) versus Theora (right) in Segment A.
+---
+
+_Comparison of the proposed system (left) versus Theora (right) in Segment A._
+
 
 The first frame comparison is shown in the figure above. A few moments after the video begins, still within Segment A, it can be observed that the ABR video (image on the left) demonstrates a significant temporal advancement compared to its Theora counterpart (image on the right). This is due to the higher framerate fluidity in the ABR solution compared to Theora. However, the image quality is noticeably superior in the Theora codec, as it transmits at a constant and high bitrate from the beginning, whereas the ABR H.264 codec is still operating at its lowest quality levels.
 
@@ -25,7 +28,9 @@ The first frame comparison is shown in the figure above. A few moments after the
 ### Segment B
 
 ![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_6.png)
-Comparison of the proposed system (left) versus Theora (right) in Segment B.
+---
+
+_Comparison of the proposed system (left) versus Theora (right) in Segment B._
 
 The figure shows the behavior during Segment B of the experiment, where the connection is irregular. Here, the image quality of both frames is similar, as the ABR system has reached its stability point and only reduces quality when network conditions require it. Notably, thanks to the H.264 codec's encoding efficiency, it is possible to achieve image quality comparable to Theora while using a lower data rate.
 
@@ -35,7 +40,10 @@ Additionally, it can be observed that the ABR system shows a significantly great
 ### Segment C
 
 ![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_7.png)
-Comparison of the proposed system (left) versus Theora (right) in Segment C.
+---
+
+_Comparison of the proposed system (left) versus Theora (right) in Segment C._
+
 
 Finally, as shown in the figure, at the end of Segment C of the experiment, it can be observed that although Theora maintains good image quality, it fails to sustain transmission for more than a few additional seconds. This results in a complete loss of communication during the progressive quality degradation process, causing the image to freeze. In contrast, the H.264 codec successfully maintains video fluidity until the end of Segment C, progressively adjusting image quality as required by network conditions.
 
