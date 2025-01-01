@@ -9,7 +9,7 @@ It is important to note that exceeding the channel's capacity does not immediate
 
 In the following figure, it can be observed that, in general terms, the system operates appropriately, aiming to stay below the channel capacity threshold. Additionally, it adapts to the various artifacts presented in the different segments of the experiment, thus demonstrating its ability to adjust and optimize under varying network conditions.
 
-<img src="https://github.com/agutig/media_repository/blob/main/pictures/benchmark_3.png" alt="Benchmark" width="600">
+<img src="https://github.com/agutig/media_repository/blob/main/tfg/benchmark_3.png" alt="Benchmark" width="600">
 - <span style="color:purple;">**Purple**</span>: Applied configuration  
 - <span style="color:black;">**Black**</span>: Channel capacity
 
