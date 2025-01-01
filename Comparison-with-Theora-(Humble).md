@@ -16,7 +16,7 @@ For the video, **'Big Buck Bunny'** was used, an animation created by the Blende
 ## Video Description
 
 ### Segment A
-![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_5.png)
+![](https://github.com/agutig/media_repository/blob/main/tfg/benchmark_5.png)
 ---
 
 _Comparison of the proposed system (left) versus Theora (right) in Segment A._
@@ -27,7 +27,7 @@ The first frame comparison is shown in the figure above. A few moments after the
 
 ### Segment B
 
-![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_6.png)
+![](https://github.com/agutig/media_repository/blob/main/tfg/benchmark_6.png)
 ---
 
 _Comparison of the proposed system (left) versus Theora (right) in Segment B._
@@ -39,7 +39,7 @@ Additionally, it can be observed that the ABR system shows a significantly great
 
 ### Segment C
 
-![](https://github.com/agutig/media_repository/blob/main/pictures/benchmark_7.png)
+![](https://github.com/agutig/media_repository/blob/main/tfg/benchmark_7.png)
 ---
 
 _Comparison of the proposed system (left) versus Theora (right) in Segment C._
