@@ -6,12 +6,12 @@ In the graphs, the predictors aim to estimate the channel capacity. Among them:
 - **Instantaneous bitrate** and **arithmetic mean** perform poorly, leading to irregular behavior, particularly during network instabilities. These predictors introduce high-amplitude spikes that affect stability.
 - In contrast, the **harmonic mean** and **median** show exceptionally accurate adjustments to the channel's response. 
 
-<img src="https://github.com/agutig/media_repository/blob/main/pictures/photo_abr_benchmark_0.png" alt="benchmarks_pred" width="600">
+<img src="https://github.com/agutig/media_repository/blob/main/tfg/photo_abr_benchmark_0.png" alt="benchmarks_pred" width="600">
 
 To provide a clearer comparison, the visualization in the previous figure was refined, resulting in the next representation. This revised figure highlights that both the harmonic mean and the median adapt well to the morphology of the time series. However, the median predictor smooths the spikes, while the harmonic mean completely eliminates them, translating into superior performance overall.
 
 
-<img src="https://github.com/agutig/media_repository/blob/main/pictures/photo_abr_benchmark_1.png" alt="benchmarks_pred" width="600">
+<img src="https://github.com/agutig/media_repository/blob/main/tfg/photo_abr_benchmark_1.png" alt="benchmarks_pred" width="600">
 
 Although the harmonic mean performs well in general, it inherently prioritizes smaller values and penalizes higher amplitudes. This makes it highly effective in the current context but also poses a risk in scenarios where small data packets are received. Since latency is measured exclusively at the receiver, a small packet size can result in a very low transmission speed, severely impacting system performance. This limitation aligns with warnings presented in [1] and [2].
 
